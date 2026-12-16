@@ -1,0 +1,56 @@
+# --- Python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Local config / secrets ----------------------------------------------
+.env
+.env.*
+!.env.example
+
+# --- Models, runtime data and logs ---------------------------------------
+models/
+sgf_data/
+logs/
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# --- Benchmark scratch ----------------------------------------------------
+benchmarks/results/mem_*/
+benchmarks/results/e2e_*/
+benchmarks/_smoke*/
+
+# --- Generated visuals and local Remotion scratch (not part of the repo) ---
+benchmarks/visuals/
+benchmarks/visuals_modern/
+benchmarks/remotion/
+node_modules/
+
+# --- Generated media ------------------------------------------------------
+*.mp4
+*.gif
+*.webm
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.avif
+
+# --- Local scratch --------------------------------------------------------
+pitest/
+
+# --- OS / editors ---------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

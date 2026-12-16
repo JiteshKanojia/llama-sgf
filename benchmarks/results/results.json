@@ -1,0 +1,1317 @@
+{
+  "config": {
+    "timestamp": "2026-12-14T14:43:37",
+    "seed": 42,
+    "embed_backend": "fastembed",
+    "scales": [
+      8192,
+      32768,
+      131072,
+      524288,
+      1048576,
+      4194304
+    ],
+    "python": "3.13.1",
+    "numpy": "2.3.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "settings": {
+      "llama_server_url": "http://127.0.0.1:8080/v1/chat/completions",
+      "request_timeout": 300.0,
+      "llama_extra_payload": {},
+      "embed_model": "BAAI/bge-small-en-v1.5",
+      "embed_backend": "fastembed",
+      "max_wells": 24,
+      "recent_turns": 4,
+      "sim_threshold": 0.76,
+      "orbital_top_k": 4,
+      "orbital_min_sim": 0.48,
+      "max_context_tokens": 3600,
+      "chars_per_token": 4.0,
+      "specificity_threshold": 0.3,
+      "data_dir": "benchmarks\\results",
+      "db_filename": "sgf_memory.db",
+      "zone2_refresh_on_merge": false,
+      "micro_summarizer": false,
+      "system_anchor": "",
+      "include_metadata": true,
+      "agent_passthrough": true,
+      "proxy_host": "127.0.0.1",
+      "proxy_port": 8090,
+      "db_path": "benchmarks\\results\\sgf_memory.db"
+    }
+  },
+  "retrieval": [
+    {
+      "target_tokens": 8192,
+      "messages": 32,
+      "measured_tokens": 7293,
+      "needles": 4,
+      "ingest_seconds": 1.69,
+      "ingest_ms_per_message": 52.68,
+      "load_ms": 6.58,
+      "db_mib": 0.3,
+      "matrix_mib": 0.04,
+      "wells": 8,
+      "orbital_records": 24,
+      "recall_at_1": 1.0,
+      "recall_at_4": 1.0,
+      "mrr": 1.0,
+      "mean_score": 0.8666,
+      "recent_window_recall": 0.0,
+      "latency_p50_ms": 6.33,
+      "latency_p95_ms": 7.29,
+      "prompt_tokens": 2874,
+      "prompt_has_recall": true,
+      "queries": [
+        {
+          "query": "Which port and security protocol does the staging Kafka broker use?",
+          "key": "9094",
+          "rank": 1,
+          "score": 0.8301,
+          "latency_ms": 7.29,
+          "top_text": "The staging Kafka broker listens on port 9094 with SASL_SSL."
+        },
+        {
+          "query": "What port does the production Postgres pooler use?",
+          "key": "6432",
+          "rank": 1,
+          "score": 0.8829,
+          "latency_ms": 6.2,
+          "top_text": "The production Postgres connection pooler listens on port 6432."
+        },
+        {
+          "query": "Which directory holds release v3.14.2?",
+          "key": "v3.14.2",
+          "rank": 1,
+          "score": 0.8571,
+          "latency_ms": 6.47,
+          "top_text": "Release v3.14.2 is deployed from /srv/app/releases/v3.14.2."
+        },
+        {
+          "query": "What is the billing service API key?",
+          "key": "billing-demo-key-7f3a",
+          "rank": 1,
+          "score": 0.8961,
+          "latency_ms": 4.81,
+          "top_text": "The billing service API key is billing-demo-key-7f3a."
+        }
+      ],
+      "memory_path": "benchmarks\\results\\mem_8192"
+    },
+    {
+      "target_tokens": 32768,
+      "messages": 131,
+      "measured_tokens": 31352,
+      "needles": 10,
+      "ingest_seconds": 8.29,
+      "ingest_ms_per_message": 63.26,
+      "load_ms": 7.24,
+      "db_mib": 0.88,
+      "matrix_mib": 0.18,
+      "wells": 11,
+      "orbital_records": 123,
+      "recall_at_1": 1.0,
+      "recall_at_4": 1.0,
+      "mrr": 1.0,
+      "mean_score": 0.8864,
+      "recent_window_recall": 0.0,
+      "latency_p50_ms": 6.82,
+      "latency_p95_ms": 8.52,
+      "prompt_tokens": 2805,
+      "prompt_has_recall": true,
+      "queries": [
+        {
+          "query": "Which port and security protocol does the staging Kafka broker use?",
+          "key": "9094",
+          "rank": 1,
+          "score": 0.8301,
+          "latency_ms": 7.9,
+          "top_text": "The staging Kafka broker listens on port 9094 with SASL_SSL."
+        },
+        {
+          "query": "What port does the production Postgres pooler use?",
+          "key": "6432",
+          "rank": 1,
+          "score": 0.8829,
+          "latency_ms": 8.52,
+          "top_text": "The production Postgres connection pooler listens on port 6432."
+        },
+        {
+          "query": "Which directory holds release v3.14.2?",
+          "key": "v3.14.2",
+          "rank": 1,
+          "score": 0.8571,
+          "latency_ms": 7.24,
+          "top_text": "Release v3.14.2 is deployed from /srv/app/releases/v3.14.2."
+        },
+        {
+          "query": "What is the billing service API key?",
+          "key": "billing-demo-key-7f3a",
+          "rank": 1,
+          "score": 0.8961,
+          "latency_ms": 6.76,
+          "top_text": "The billing service API key is billing-demo-key-7f3a."
+        },
+        {
+          "query": "What is the production Redis endpoint?",
+          "key": "cache.prod.internal",
+          "rank": 1,
+          "score": 0.8864,
+          "latency_ms": 6.48,
+          "top_text": "The production Redis endpoint is redis://cache.prod.internal:6380/0."
+        },
+        {
+          "query": "Which checkout feature flag is enabled?",
+          "key": "CHECKOUT_V2",
+          "rank": 1,
+          "score": 0.8522,
+          "latency_ms": 6.88,
+          "top_text": "Feature flag CHECKOUT_V2 is enabled for all users."
+        },
+        {
+          "query": "What is the gateway request timeout?",
+          "key": "47",
+          "rank": 1,
+          "score": 0.8876,
+          "latency_ms": 7.08,
+          "top_text": "The gateway request timeout is 47 seconds."
+        },
+        {
+          "query": "Which build number passed the staging smoke tests?",
+          "key": "20261214.3",
+          "rank": 1,
+          "score": 0.9441,
+          "latency_ms": 6.45,
+          "top_text": "Build number 20261214.3 passed the staging smoke tests."
+        },
+        {
+          "query": "Which S3 bucket stores the artifacts?",
+          "key": "sgf-prod-artifacts",
+          "rank": 1,
+          "score": 0.8939,
+          "latency_ms": 5.34,
+          "top_text": "Artifacts are stored in the s3://sgf-prod-artifacts bucket."
+        },
+        {
+          "query": "What is the incident correlation id?",
+          "key": "3f2a7c9e",
+          "rank": 1,
+          "score": 0.9335,
+          "latency_ms": 5.28,
+          "top_text": "The incident correlation id is 3f2a7c9e-4b1d-4f6a-9c2e-8d7b6a5f4e3d."
+        }
+      ],
+      "memory_path": "benchmarks\\results\\mem_32768"
+    },
+    {
+      "target_tokens": 131072,
+      "messages": 524,
+      "measured_tokens": 129340,
+      "needles": 24,
+      "ingest_seconds": 33.03,
+      "ingest_ms_per_message": 63.03,
+      "load_ms": 16.26,
+      "db_mib": 3.26,
+      "matrix_mib": 0.76,
+      "wells": 24,
+      "orbital_records": 516,
+      "recall_at_1": 1.0,
+      "recall_at_4": 1.0,
+      "mrr": 1.0,
+      "mean_score": 0.8687,
+      "recent_window_recall": 0.0,
+      "latency_p50_ms": 6.61,
+      "latency_p95_ms": 8.9,
+      "prompt_tokens": 3032,
+      "prompt_has_recall": true,
+      "queries": [
+        {
+          "query": "Which port and security protocol does the staging Kafka broker use?",
+          "key": "9094",
+          "rank": 1,
+          "score": 0.8301,
+          "latency_ms": 8.06,
+          "top_text": "The staging Kafka broker listens on port 9094 with SASL_SSL."
+        },
+        {
+          "query": "What port does the production Postgres pooler use?",
+          "key": "6432",
+          "rank": 1,
+          "score": 0.8829,
+          "latency_ms": 7.56,
+          "top_text": "The production Postgres connection pooler listens on port 6432."
+        },
+        {
+          "query": "Which directory holds release v3.14.2?",
+          "key": "v3.14.2",
+          "rank": 1,
+          "score": 0.8571,
+          "latency_ms": 7.76,
+          "top_text": "Release v3.14.2 is deployed from /srv/app/releases/v3.14.2."
+        },
+        {
+          "query": "What is the billing service API key?",
+          "key": "billing-demo-key-7f3a",
+          "rank": 1,
+          "score": 0.8961,
+          "latency_ms": 6.91,
+          "top_text": "The billing service API key is billing-demo-key-7f3a."
+        },
+        {
+          "query": "What is the production Redis endpoint?",
+          "key": "cache.prod.internal",
+          "rank": 1,
+          "score": 0.8864,
+          "latency_ms": 6.36,
+          "top_text": "The production Redis endpoint is redis://cache.prod.internal:6380/0."
+        },
+        {
+          "query": "Which checkout feature flag is enabled?",
+          "key": "CHECKOUT_V2",
+          "rank": 1,
+          "score": 0.8522,
+          "latency_ms": 8.9,
+          "top_text": "Feature flag CHECKOUT_V2 is enabled for all users."
+        },
+        {
+          "query": "What is the gateway request timeout?",
+          "key": "47",
+          "rank": 1,
+          "score": 0.8876,
+          "latency_ms": 10.21,
+          "top_text": "The gateway request timeout is 47 seconds."
+        },
+        {
+          "query": "Which build number passed the staging smoke tests?",
+          "key": "20261214.3",
+          "rank": 1,
+          "score": 0.9441,
+          "latency_ms": 6.79,
+          "top_text": "Build number 20261214.3 passed the staging smoke tests."
+        },
+        {
+          "query": "Which S3 bucket stores the artifacts?",
+          "key": "sgf-prod-artifacts",
+          "rank": 1,
+          "score": 0.8939,
+          "latency_ms": 6.57,
+          "top_text": "Artifacts are stored in the s3://sgf-prod-artifacts bucket."
+        },
+        {
+          "query": "What is the incident correlation id?",
+          "key": "3f2a7c9e",
+          "rank": 1,
+          "score": 0.9335,
+          "latency_ms": 6.23,
+          "top_text": "The incident correlation id is 3f2a7c9e-4b1d-4f6a-9c2e-8d7b6a5f4e3d."
+        },
+        {
+          "query": "What is the inference server IP address?",
+          "key": "10.42.7.19",
+          "rank": 1,
+          "score": 0.8949,
+          "latency_ms": 5.92,
+          "top_text": "The inference server IP is 10.42.7.19."
+        },
+        {
+          "query": "What port does the admin console listen on?",
+          "key": "8443",
+          "rank": 1,
+          "score": 0.8909,
+          "latency_ms": 7.01,
+          "top_text": "The admin console listens on port 8443."
+        },
+        {
+          "query": "Which SDK version is pinned?",
+          "key": "v2.9.1",
+          "rank": 1,
+          "score": 0.8978,
+          "latency_ms": 6.17,
+          "top_text": "The pinned SDK version is v2.9.1."
+        },
+        {
+          "query": "How often must secrets rotate?",
+          "key": "90",
+          "rank": 1,
+          "score": 0.8432,
+          "latency_ms": 7.98,
+          "top_text": "Secrets must rotate every 90 days."
+        },
+        {
+          "query": "What is the monthly token budget?",
+          "key": "1,250,000",
+          "rank": 1,
+          "score": 0.8438,
+          "latency_ms": 6.64,
+          "top_text": "The monthly token budget is 1,250,000 tokens."
+        },
+        {
+          "query": "Where are recall diagnostics written?",
+          "key": "/var/log/sgf/recall.log",
+          "rank": 1,
+          "score": 0.8509,
+          "latency_ms": 5.81,
+          "top_text": "Recall diagnostics are written to /var/log/sgf/recall.log."
+        },
+        {
+          "query": "How many wells does the orbit index use?",
+          "key": "MAX_WELLS=24",
+          "rank": 1,
+          "score": 0.8659,
+          "latency_ms": 6.96,
+          "top_text": "The orbit index uses MAX_WELLS=24 wells."
+        },
+        {
+          "query": "Which commit is deployed?",
+          "key": "19ff817fb",
+          "rank": 1,
+          "score": 0.8484,
+          "latency_ms": 5.78,
+          "top_text": "The deployed commit is 19ff817fb."
+        },
+        {
+          "query": "Which queue receives billing events?",
+          "key": "billing.events.v2",
+          "rank": 1,
+          "score": 0.8543,
+          "latency_ms": 6.14,
+          "top_text": "Billing events are published to the billing.events.v2 queue."
+        },
+        {
+          "query": "Which region is primary?",
+          "key": "eu-west-1",
+          "rank": 1,
+          "score": 0.7859,
+          "latency_ms": 6.09,
+          "top_text": "The primary region is eu-west-1."
+        },
+        {
+          "query": "What is the job retry limit?",
+          "key": "seven attempts",
+          "rank": 1,
+          "score": 0.8177,
+          "latency_ms": 6.3,
+          "top_text": "The job retry limit is seven attempts."
+        },
+        {
+          "query": "What is the operations dashboard uid?",
+          "key": "ops-7f2a",
+          "rank": 1,
+          "score": 0.8776,
+          "latency_ms": 6.91,
+          "top_text": "The operations dashboard uid is ops-7f2a."
+        },
+        {
+          "query": "Which encryption scheme protects backups?",
+          "key": "AES-256-GCM",
+          "rank": 1,
+          "score": 0.8145,
+          "latency_ms": 6.38,
+          "top_text": "Backups are encrypted with AES-256-GCM."
+        },
+        {
+          "query": "Where is the model checkpoint stored?",
+          "key": "nanbeige-4.3-3b-q4.gguf",
+          "rank": 1,
+          "score": 0.8994,
+          "latency_ms": 6.47,
+          "top_text": "The model checkpoint is stored at /models/nanbeige-4.3-3b-q4.gguf."
+        }
+      ],
+      "memory_path": "benchmarks\\results\\mem_131072"
+    },
+    {
+      "target_tokens": 524288,
+      "messages": 2097,
+      "measured_tokens": 534972,
+      "needles": 24,
+      "ingest_seconds": 135.55,
+      "ingest_ms_per_message": 64.64,
+      "load_ms": 47.32,
+      "db_mib": 15.7,
+      "matrix_mib": 3.06,
+      "wells": 24,
+      "orbital_records": 2089,
+      "recall_at_1": 1.0,
+      "recall_at_4": 1.0,
+      "mrr": 1.0,
+      "mean_score": 0.8687,
+      "recent_window_recall": 0.0,
+      "latency_p50_ms": 6.34,
+      "latency_p95_ms": 7.32,
+      "prompt_tokens": 3055,
+      "prompt_has_recall": true,
+      "queries": [
+        {
+          "query": "Which port and security protocol does the staging Kafka broker use?",
+          "key": "9094",
+          "rank": 1,
+          "score": 0.8301,
+          "latency_ms": 7.62,
+          "top_text": "The staging Kafka broker listens on port 9094 with SASL_SSL."
+        },
+        {
+          "query": "What port does the production Postgres pooler use?",
+          "key": "6432",
+          "rank": 1,
+          "score": 0.8829,
+          "latency_ms": 6.41,
+          "top_text": "The production Postgres connection pooler listens on port 6432."
+        },
+        {
+          "query": "Which directory holds release v3.14.2?",
+          "key": "v3.14.2",
+          "rank": 1,
+          "score": 0.8571,
+          "latency_ms": 6.62,
+          "top_text": "Release v3.14.2 is deployed from /srv/app/releases/v3.14.2."
+        },
+        {
+          "query": "What is the billing service API key?",
+          "key": "billing-demo-key-7f3a",
+          "rank": 1,
+          "score": 0.8961,
+          "latency_ms": 6.34,
+          "top_text": "The billing service API key is billing-demo-key-7f3a."
+        },
+        {
+          "query": "What is the production Redis endpoint?",
+          "key": "cache.prod.internal",
+          "rank": 1,
+          "score": 0.8864,
+          "latency_ms": 6.35,
+          "top_text": "The production Redis endpoint is redis://cache.prod.internal:6380/0."
+        },
+        {
+          "query": "Which checkout feature flag is enabled?",
+          "key": "CHECKOUT_V2",
+          "rank": 1,
+          "score": 0.8522,
+          "latency_ms": 6.53,
+          "top_text": "Feature flag CHECKOUT_V2 is enabled for all users."
+        },
+        {
+          "query": "What is the gateway request timeout?",
+          "key": "47",
+          "rank": 1,
+          "score": 0.8876,
+          "latency_ms": 5.92,
+          "top_text": "The gateway request timeout is 47 seconds."
+        },
+        {
+          "query": "Which build number passed the staging smoke tests?",
+          "key": "20261214.3",
+          "rank": 1,
+          "score": 0.9441,
+          "latency_ms": 6.67,
+          "top_text": "Build number 20261214.3 passed the staging smoke tests."
+        },
+        {
+          "query": "Which S3 bucket stores the artifacts?",
+          "key": "sgf-prod-artifacts",
+          "rank": 1,
+          "score": 0.8939,
+          "latency_ms": 6.08,
+          "top_text": "Artifacts are stored in the s3://sgf-prod-artifacts bucket."
+        },
+        {
+          "query": "What is the incident correlation id?",
+          "key": "3f2a7c9e",
+          "rank": 1,
+          "score": 0.9335,
+          "latency_ms": 5.96,
+          "top_text": "The incident correlation id is 3f2a7c9e-4b1d-4f6a-9c2e-8d7b6a5f4e3d."
+        },
+        {
+          "query": "What is the inference server IP address?",
+          "key": "10.42.7.19",
+          "rank": 1,
+          "score": 0.8949,
+          "latency_ms": 6.4,
+          "top_text": "The inference server IP is 10.42.7.19."
+        },
+        {
+          "query": "What port does the admin console listen on?",
+          "key": "8443",
+          "rank": 1,
+          "score": 0.8909,
+          "latency_ms": 7.32,
+          "top_text": "The admin console listens on port 8443."
+        },
+        {
+          "query": "Which SDK version is pinned?",
+          "key": "v2.9.1",
+          "rank": 1,
+          "score": 0.8978,
+          "latency_ms": 6.82,
+          "top_text": "The pinned SDK version is v2.9.1."
+        },
+        {
+          "query": "How often must secrets rotate?",
+          "key": "90",
+          "rank": 1,
+          "score": 0.8432,
+          "latency_ms": 6.48,
+          "top_text": "Secrets must rotate every 90 days."
+        },
+        {
+          "query": "What is the monthly token budget?",
+          "key": "1,250,000",
+          "rank": 1,
+          "score": 0.8438,
+          "latency_ms": 6.5,
+          "top_text": "The monthly token budget is 1,250,000 tokens."
+        },
+        {
+          "query": "Where are recall diagnostics written?",
+          "key": "/var/log/sgf/recall.log",
+          "rank": 1,
+          "score": 0.8509,
+          "latency_ms": 5.63,
+          "top_text": "Recall diagnostics are written to /var/log/sgf/recall.log."
+        },
+        {
+          "query": "How many wells does the orbit index use?",
+          "key": "MAX_WELLS=24",
+          "rank": 1,
+          "score": 0.8659,
+          "latency_ms": 6.18,
+          "top_text": "The orbit index uses MAX_WELLS=24 wells."
+        },
+        {
+          "query": "Which commit is deployed?",
+          "key": "19ff817fb",
+          "rank": 1,
+          "score": 0.8484,
+          "latency_ms": 6.2,
+          "top_text": "The deployed commit is 19ff817fb."
+        },
+        {
+          "query": "Which queue receives billing events?",
+          "key": "billing.events.v2",
+          "rank": 1,
+          "score": 0.8543,
+          "latency_ms": 6.5,
+          "top_text": "Billing events are published to the billing.events.v2 queue."
+        },
+        {
+          "query": "Which region is primary?",
+          "key": "eu-west-1",
+          "rank": 1,
+          "score": 0.7859,
+          "latency_ms": 5.91,
+          "top_text": "The primary region is eu-west-1."
+        },
+        {
+          "query": "What is the job retry limit?",
+          "key": "seven attempts",
+          "rank": 1,
+          "score": 0.8177,
+          "latency_ms": 5.71,
+          "top_text": "The job retry limit is seven attempts."
+        },
+        {
+          "query": "What is the operations dashboard uid?",
+          "key": "ops-7f2a",
+          "rank": 1,
+          "score": 0.8776,
+          "latency_ms": 5.46,
+          "top_text": "The operations dashboard uid is ops-7f2a."
+        },
+        {
+          "query": "Which encryption scheme protects backups?",
+          "key": "AES-256-GCM",
+          "rank": 1,
+          "score": 0.8145,
+          "latency_ms": 5.65,
+          "top_text": "Backups are encrypted with AES-256-GCM."
+        },
+        {
+          "query": "Where is the model checkpoint stored?",
+          "key": "nanbeige-4.3-3b-q4.gguf",
+          "rank": 1,
+          "score": 0.8994,
+          "latency_ms": 5.54,
+          "top_text": "The model checkpoint is stored at /models/nanbeige-4.3-3b-q4.gguf."
+        }
+      ],
+      "memory_path": "benchmarks\\results\\mem_524288"
+    },
+    {
+      "target_tokens": 1048576,
+      "messages": 4194,
+      "measured_tokens": 1076861,
+      "needles": 24,
+      "ingest_seconds": 258.96,
+      "ingest_ms_per_message": 61.74,
+      "load_ms": 59.75,
+      "db_mib": 26.61,
+      "matrix_mib": 6.13,
+      "wells": 24,
+      "orbital_records": 4186,
+      "recall_at_1": 1.0,
+      "recall_at_4": 1.0,
+      "mrr": 1.0,
+      "mean_score": 0.8687,
+      "recent_window_recall": 0.0,
+      "latency_p50_ms": 5.59,
+      "latency_p95_ms": 6.81,
+      "prompt_tokens": 3009,
+      "prompt_has_recall": true,
+      "queries": [
+        {
+          "query": "Which port and security protocol does the staging Kafka broker use?",
+          "key": "9094",
+          "rank": 1,
+          "score": 0.8301,
+          "latency_ms": 7.06,
+          "top_text": "The staging Kafka broker listens on port 9094 with SASL_SSL."
+        },
+        {
+          "query": "What port does the production Postgres pooler use?",
+          "key": "6432",
+          "rank": 1,
+          "score": 0.8829,
+          "latency_ms": 6.81,
+          "top_text": "The production Postgres connection pooler listens on port 6432."
+        },
+        {
+          "query": "Which directory holds release v3.14.2?",
+          "key": "v3.14.2",
+          "rank": 1,
+          "score": 0.8571,
+          "latency_ms": 5.99,
+          "top_text": "Release v3.14.2 is deployed from /srv/app/releases/v3.14.2."
+        },
+        {
+          "query": "What is the billing service API key?",
+          "key": "billing-demo-key-7f3a",
+          "rank": 1,
+          "score": 0.8961,
+          "latency_ms": 6.28,
+          "top_text": "The billing service API key is billing-demo-key-7f3a."
+        },
+        {
+          "query": "What is the production Redis endpoint?",
+          "key": "cache.prod.internal",
+          "rank": 1,
+          "score": 0.8864,
+          "latency_ms": 5.94,
+          "top_text": "The production Redis endpoint is redis://cache.prod.internal:6380/0."
+        },
+        {
+          "query": "Which checkout feature flag is enabled?",
+          "key": "CHECKOUT_V2",
+          "rank": 1,
+          "score": 0.8522,
+          "latency_ms": 5.58,
+          "top_text": "Feature flag CHECKOUT_V2 is enabled for all users."
+        },
+        {
+          "query": "What is the gateway request timeout?",
+          "key": "47",
+          "rank": 1,
+          "score": 0.8876,
+          "latency_ms": 5.31,
+          "top_text": "The gateway request timeout is 47 seconds."
+        },
+        {
+          "query": "Which build number passed the staging smoke tests?",
+          "key": "20261214.3",
+          "rank": 1,
+          "score": 0.9441,
+          "latency_ms": 5.45,
+          "top_text": "Build number 20261214.3 passed the staging smoke tests."
+        },
+        {
+          "query": "Which S3 bucket stores the artifacts?",
+          "key": "sgf-prod-artifacts",
+          "rank": 1,
+          "score": 0.8939,
+          "latency_ms": 5.59,
+          "top_text": "Artifacts are stored in the s3://sgf-prod-artifacts bucket."
+        },
+        {
+          "query": "What is the incident correlation id?",
+          "key": "3f2a7c9e",
+          "rank": 1,
+          "score": 0.9335,
+          "latency_ms": 5.51,
+          "top_text": "The incident correlation id is 3f2a7c9e-4b1d-4f6a-9c2e-8d7b6a5f4e3d."
+        },
+        {
+          "query": "What is the inference server IP address?",
+          "key": "10.42.7.19",
+          "rank": 1,
+          "score": 0.8949,
+          "latency_ms": 5.32,
+          "top_text": "The inference server IP is 10.42.7.19."
+        },
+        {
+          "query": "What port does the admin console listen on?",
+          "key": "8443",
+          "rank": 1,
+          "score": 0.8909,
+          "latency_ms": 6.35,
+          "top_text": "The admin console listens on port 8443."
+        },
+        {
+          "query": "Which SDK version is pinned?",
+          "key": "v2.9.1",
+          "rank": 1,
+          "score": 0.8978,
+          "latency_ms": 5.26,
+          "top_text": "The pinned SDK version is v2.9.1."
+        },
+        {
+          "query": "How often must secrets rotate?",
+          "key": "90",
+          "rank": 1,
+          "score": 0.8432,
+          "latency_ms": 5.94,
+          "top_text": "Secrets must rotate every 90 days."
+        },
+        {
+          "query": "What is the monthly token budget?",
+          "key": "1,250,000",
+          "rank": 1,
+          "score": 0.8438,
+          "latency_ms": 5.47,
+          "top_text": "The monthly token budget is 1,250,000 tokens."
+        },
+        {
+          "query": "Where are recall diagnostics written?",
+          "key": "/var/log/sgf/recall.log",
+          "rank": 1,
+          "score": 0.8509,
+          "latency_ms": 5.16,
+          "top_text": "Recall diagnostics are written to /var/log/sgf/recall.log."
+        },
+        {
+          "query": "How many wells does the orbit index use?",
+          "key": "MAX_WELLS=24",
+          "rank": 1,
+          "score": 0.8659,
+          "latency_ms": 6.14,
+          "top_text": "The orbit index uses MAX_WELLS=24 wells."
+        },
+        {
+          "query": "Which commit is deployed?",
+          "key": "19ff817fb",
+          "rank": 1,
+          "score": 0.8484,
+          "latency_ms": 5.38,
+          "top_text": "The deployed commit is 19ff817fb."
+        },
+        {
+          "query": "Which queue receives billing events?",
+          "key": "billing.events.v2",
+          "rank": 1,
+          "score": 0.8543,
+          "latency_ms": 5.05,
+          "top_text": "Billing events are published to the billing.events.v2 queue."
+        },
+        {
+          "query": "Which region is primary?",
+          "key": "eu-west-1",
+          "rank": 1,
+          "score": 0.7859,
+          "latency_ms": 5.33,
+          "top_text": "The primary region is eu-west-1."
+        },
+        {
+          "query": "What is the job retry limit?",
+          "key": "seven attempts",
+          "rank": 1,
+          "score": 0.8177,
+          "latency_ms": 5.83,
+          "top_text": "The job retry limit is seven attempts."
+        },
+        {
+          "query": "What is the operations dashboard uid?",
+          "key": "ops-7f2a",
+          "rank": 1,
+          "score": 0.8776,
+          "latency_ms": 5.36,
+          "top_text": "The operations dashboard uid is ops-7f2a."
+        },
+        {
+          "query": "Which encryption scheme protects backups?",
+          "key": "AES-256-GCM",
+          "rank": 1,
+          "score": 0.8145,
+          "latency_ms": 5.59,
+          "top_text": "Backups are encrypted with AES-256-GCM."
+        },
+        {
+          "query": "Where is the model checkpoint stored?",
+          "key": "nanbeige-4.3-3b-q4.gguf",
+          "rank": 1,
+          "score": 0.8994,
+          "latency_ms": 5.64,
+          "top_text": "The model checkpoint is stored at /models/nanbeige-4.3-3b-q4.gguf."
+        }
+      ],
+      "memory_path": "benchmarks\\results\\mem_1048576"
+    },
+    {
+      "target_tokens": 4194304,
+      "messages": 16777,
+      "measured_tokens": 4325957,
+      "needles": 24,
+      "ingest_seconds": 1022.21,
+      "ingest_ms_per_message": 60.93,
+      "load_ms": 256.63,
+      "db_mib": 93.41,
+      "matrix_mib": 24.56,
+      "wells": 24,
+      "orbital_records": 16769,
+      "recall_at_1": 1.0,
+      "recall_at_4": 1.0,
+      "mrr": 1.0,
+      "mean_score": 0.8687,
+      "recent_window_recall": 0.0,
+      "latency_p50_ms": 6.45,
+      "latency_p95_ms": 7.64,
+      "prompt_tokens": 3083,
+      "prompt_has_recall": true,
+      "queries": [
+        {
+          "query": "Which port and security protocol does the staging Kafka broker use?",
+          "key": "9094",
+          "rank": 1,
+          "score": 0.8301,
+          "latency_ms": 7.62,
+          "top_text": "The staging Kafka broker listens on port 9094 with SASL_SSL."
+        },
+        {
+          "query": "What port does the production Postgres pooler use?",
+          "key": "6432",
+          "rank": 1,
+          "score": 0.8829,
+          "latency_ms": 7.1,
+          "top_text": "The production Postgres connection pooler listens on port 6432."
+        },
+        {
+          "query": "Which directory holds release v3.14.2?",
+          "key": "v3.14.2",
+          "rank": 1,
+          "score": 0.8571,
+          "latency_ms": 7.64,
+          "top_text": "Release v3.14.2 is deployed from /srv/app/releases/v3.14.2."
+        },
+        {
+          "query": "What is the billing service API key?",
+          "key": "billing-demo-key-7f3a",
+          "rank": 1,
+          "score": 0.8961,
+          "latency_ms": 7.23,
+          "top_text": "The billing service API key is billing-demo-key-7f3a."
+        },
+        {
+          "query": "What is the production Redis endpoint?",
+          "key": "cache.prod.internal",
+          "rank": 1,
+          "score": 0.8864,
+          "latency_ms": 7.13,
+          "top_text": "The production Redis endpoint is redis://cache.prod.internal:6380/0."
+        },
+        {
+          "query": "Which checkout feature flag is enabled?",
+          "key": "CHECKOUT_V2",
+          "rank": 1,
+          "score": 0.8522,
+          "latency_ms": 6.19,
+          "top_text": "Feature flag CHECKOUT_V2 is enabled for all users."
+        },
+        {
+          "query": "What is the gateway request timeout?",
+          "key": "47",
+          "rank": 1,
+          "score": 0.8876,
+          "latency_ms": 6.52,
+          "top_text": "The gateway request timeout is 47 seconds."
+        },
+        {
+          "query": "Which build number passed the staging smoke tests?",
+          "key": "20261214.3",
+          "rank": 1,
+          "score": 0.9441,
+          "latency_ms": 7.3,
+          "top_text": "Build number 20261214.3 passed the staging smoke tests."
+        },
+        {
+          "query": "Which S3 bucket stores the artifacts?",
+          "key": "sgf-prod-artifacts",
+          "rank": 1,
+          "score": 0.8939,
+          "latency_ms": 6.67,
+          "top_text": "Artifacts are stored in the s3://sgf-prod-artifacts bucket."
+        },
+        {
+          "query": "What is the incident correlation id?",
+          "key": "3f2a7c9e",
+          "rank": 1,
+          "score": 0.9335,
+          "latency_ms": 8.22,
+          "top_text": "The incident correlation id is 3f2a7c9e-4b1d-4f6a-9c2e-8d7b6a5f4e3d."
+        },
+        {
+          "query": "What is the inference server IP address?",
+          "key": "10.42.7.19",
+          "rank": 1,
+          "score": 0.8949,
+          "latency_ms": 7.15,
+          "top_text": "The inference server IP is 10.42.7.19."
+        },
+        {
+          "query": "What port does the admin console listen on?",
+          "key": "8443",
+          "rank": 1,
+          "score": 0.8909,
+          "latency_ms": 7.21,
+          "top_text": "The admin console listens on port 8443."
+        },
+        {
+          "query": "Which SDK version is pinned?",
+          "key": "v2.9.1",
+          "rank": 1,
+          "score": 0.8978,
+          "latency_ms": 6.14,
+          "top_text": "The pinned SDK version is v2.9.1."
+        },
+        {
+          "query": "How often must secrets rotate?",
+          "key": "90",
+          "rank": 1,
+          "score": 0.8432,
+          "latency_ms": 6.68,
+          "top_text": "Secrets must rotate every 90 days."
+        },
+        {
+          "query": "What is the monthly token budget?",
+          "key": "1,250,000",
+          "rank": 1,
+          "score": 0.8438,
+          "latency_ms": 5.71,
+          "top_text": "The monthly token budget is 1,250,000 tokens."
+        },
+        {
+          "query": "Where are recall diagnostics written?",
+          "key": "/var/log/sgf/recall.log",
+          "rank": 1,
+          "score": 0.8509,
+          "latency_ms": 5.67,
+          "top_text": "Recall diagnostics are written to /var/log/sgf/recall.log."
+        },
+        {
+          "query": "How many wells does the orbit index use?",
+          "key": "MAX_WELLS=24",
+          "rank": 1,
+          "score": 0.8659,
+          "latency_ms": 6.37,
+          "top_text": "The orbit index uses MAX_WELLS=24 wells."
+        },
+        {
+          "query": "Which commit is deployed?",
+          "key": "19ff817fb",
+          "rank": 1,
+          "score": 0.8484,
+          "latency_ms": 5.58,
+          "top_text": "The deployed commit is 19ff817fb."
+        },
+        {
+          "query": "Which queue receives billing events?",
+          "key": "billing.events.v2",
+          "rank": 1,
+          "score": 0.8543,
+          "latency_ms": 6.12,
+          "top_text": "Billing events are published to the billing.events.v2 queue."
+        },
+        {
+          "query": "Which region is primary?",
+          "key": "eu-west-1",
+          "rank": 1,
+          "score": 0.7859,
+          "latency_ms": 6.05,
+          "top_text": "The primary region is eu-west-1."
+        },
+        {
+          "query": "What is the job retry limit?",
+          "key": "seven attempts",
+          "rank": 1,
+          "score": 0.8177,
+          "latency_ms": 6.07,
+          "top_text": "The job retry limit is seven attempts."
+        },
+        {
+          "query": "What is the operations dashboard uid?",
+          "key": "ops-7f2a",
+          "rank": 1,
+          "score": 0.8776,
+          "latency_ms": 6.23,
+          "top_text": "The operations dashboard uid is ops-7f2a."
+        },
+        {
+          "query": "Which encryption scheme protects backups?",
+          "key": "AES-256-GCM",
+          "rank": 1,
+          "score": 0.8145,
+          "latency_ms": 5.97,
+          "top_text": "Backups are encrypted with AES-256-GCM."
+        },
+        {
+          "query": "Where is the model checkpoint stored?",
+          "key": "nanbeige-4.3-3b-q4.gguf",
+          "rank": 1,
+          "score": 0.8994,
+          "latency_ms": 5.95,
+          "top_text": "The model checkpoint is stored at /models/nanbeige-4.3-3b-q4.gguf."
+        }
+      ],
+      "memory_path": "benchmarks\\results\\mem_4194304"
+    }
+  ],
+  "e2e": [
+    {
+      "target_tokens": 32768,
+      "questions": 6,
+      "sgf_accuracy": 1.0,
+      "baseline_accuracy": 0.1667,
+      "details": [
+        {
+          "query": "Which port and security protocol does the staging Kafka broker use?",
+          "key": "9094",
+          "sgf_correct": true,
+          "baseline_correct": false,
+          "answer": "The staging Kafka broker uses **port 9094 with SASL_SSL** as stated in the memory record.",
+          "baseline_answer": "Your question is somewhat underspecified because **Kafka brokers do not have a single fixed \"staging\" configuration** \u2014 the port and security protocol depend on the deployment environment, architecture, and how \"staging\" is defined. Kafka i",
+          "prompt_tokens": 2805,
+          "recall_hits": 4,
+          "prompt_n": 2294,
+          "predicted_n": 26
+        },
+        {
+          "query": "What port does the production Postgres pooler use?",
+          "key": "6432",
+          "sgf_correct": true,
+          "baseline_correct": false,
+          "answer": "The production Postgres connection pooler uses **port 6432**.\n\nThis comes directly from the Orbital Recall excerpt: *\"The production Postgres connection pooler listens on port 6432.\"*",
+          "baseline_answer": "Your question is somewhat ambiguous because **\"production Postgres pooler\"** could refer to several different things depending on context. There isn't a single universal answer without knowing the specific system/configuration. However, I c",
+          "prompt_tokens": 2801,
+          "recall_hits": 4,
+          "prompt_n": 167,
+          "predicted_n": 45
+        },
+        {
+          "query": "Which directory holds release v3.14.2?",
+          "key": "v3.14.2",
+          "sgf_correct": true,
+          "baseline_correct": true,
+          "answer": "Based on the Orbital Recall excerpt, **release v3.14.2 is deployed from `/srv/app/releases/v3.14.2`**.\n\nThat is the exact directory path recorded in the memory for this release. No other directory is indicated for v3.14.2 in the available r",
+          "baseline_answer": "I don't have enough context to determine **which directory holds release v3.14.2**. To answer accurately, I need some clarification or information from you. Here are the possible ways to resolve this:\n\n---\n\n### \ud83d\udd0d Why I can't answer directly",
+          "prompt_tokens": 2796,
+          "recall_hits": 4,
+          "prompt_n": 174,
+          "predicted_n": 70
+        },
+        {
+          "query": "What is the billing service API key?",
+          "key": "billing-demo-key-7f3a",
+          "sgf_correct": true,
+          "baseline_correct": false,
+          "answer": "The billing service API key is **billing-demo-key-7f3a**.\n\nThis comes directly from the Orbital Recall excerpt (turn 38), which states verbatim: *\"The billing service API key is billing-demo-key-7f3a.\"* No other value is supported by the available ",
+          "baseline_answer": "I don't have access to your specific **billing service API key**, and I cannot provide or reveal one for you. Here's why, along with guidance on how to obtain one properly:\n\n---\n\n### \u26a0\ufe0f Important Security Note\n**API keys are sensitive crede",
+          "prompt_tokens": 2787,
+          "recall_hits": 4,
+          "prompt_n": 142,
+          "predicted_n": 80
+        },
+        {
+          "query": "What is the production Redis endpoint?",
+          "key": "cache.prod.internal",
+          "sgf_correct": true,
+          "baseline_correct": false,
+          "answer": "The production Redis endpoint is **redis://cache.prod.internal:6380/0**.\n\nThis comes directly from the Orbital Recall excerpt (turn 50, sim 0.89), which matches the memory block W006. No other values or constraints are needed to answer this",
+          "baseline_answer": "The question **\"What is the production Redis endpoint?\"** is somewhat ambiguous because it depends on the context, system architecture, and environment you're referring to. There is no single universal answer \u2014 **\"production Redis endpoint\"",
+          "prompt_tokens": 2796,
+          "recall_hits": 4,
+          "prompt_n": 164,
+          "predicted_n": 67
+        },
+        {
+          "query": "Which checkout feature flag is enabled?",
+          "key": "CHECKOUT_V2",
+          "sgf_correct": true,
+          "baseline_correct": false,
+          "answer": "**CHECKOUT_V2** is the enabled checkout feature flag.\n\nThis comes directly from the Orbital Recall excerpt: *\"Feature flag CHECKOUT_V2 is enabled for all users.\"* No other checkout flag appears in the retrieved memory, so that is the only o",
+          "baseline_answer": "I don't have access to your specific system, codebase, or configuration data, so **I cannot determine which checkout feature flag is enabled** for your environment. Feature flags are configuration-dependent and vary by product, deployment, ",
+          "prompt_tokens": 2785,
+          "recall_hits": 4,
+          "prompt_n": 145,
+          "predicted_n": 62
+        }
+      ]
+    },
+    {
+      "target_tokens": 1048576,
+      "questions": 6,
+      "sgf_accuracy": 1.0,
+      "baseline_accuracy": 0.1667,
+      "details": [
+        {
+          "query": "Which port and security protocol does the staging Kafka broker use?",
+          "key": "9094",
+          "sgf_correct": true,
+          "baseline_correct": false,
+          "answer": "Based on the **Orbital Recall** excerpt from turn 3, the staging Kafka broker uses:\n\n- **Port:** **9094**\n- **Security protocol:** **SASL_SSL**\n\nThis is the only exact detail available in the retrieved memory for that specific component. No",
+          "baseline_answer": "Your question is somewhat underspecified because **Kafka brokers do not have a single fixed \"port\" or \"security protocol\" universally** \u2014 the answer depends on the deployment configuration, version, and environment. However, I can provide t",
+          "prompt_tokens": 3008,
+          "recall_hits": 4,
+          "prompt_n": 2996,
+          "predicted_n": 92
+        },
+        {
+          "query": "What port does the production Postgres pooler use?",
+          "key": "6432",
+          "sgf_correct": true,
+          "baseline_correct": false,
+          "answer": "The production Postgres connection pooler listens on **port 6432**.\n\nThis is directly supported by the Orbital Recall excerpt from turn 177: *\"The production Postgres connection pooler listens on port 6432.\"*",
+          "baseline_answer": "Your question is somewhat ambiguous because **\"production Postgres pooler\"** isn't a standardized, universally known component \u2014 the port depends on **which specific system/configuration** you're referring to. There is no single answer with",
+          "prompt_tokens": 3010,
+          "recall_hits": 4,
+          "prompt_n": 173,
+          "predicted_n": 53
+        },
+        {
+          "query": "Which directory holds release v3.14.2?",
+          "key": "v3.14.2",
+          "sgf_correct": true,
+          "baseline_correct": true,
+          "answer": "Based on the Orbital Recall excerpt, **release v3.14.2 is deployed from `/srv/app/releases/v3.14.2`**. That directory holds the release.\n\n(Note: the surrounding garden/olive-themed turns and other memory wells do not alter this specific fac",
+          "baseline_answer": "I don't have enough context to determine **which directory holds release v3.14.2**. To answer accurately, I need some clarification or information from you. Here are the possibilities and what I need:\n\n---\n\n### \ud83d\udd0d Why I can't answer directly",
+          "prompt_tokens": 2997,
+          "recall_hits": 4,
+          "prompt_n": 175,
+          "predicted_n": 75
+        },
+        {
+          "query": "What is the billing service API key?",
+          "key": "billing-demo-key-7f3a",
+          "sgf_correct": true,
+          "baseline_correct": false,
+          "answer": "The billing service API key is **billing-demo-key-7f3a**.\n\nThis comes directly from the Orbital Recall excerpt (turn 525), which states verbatim: *\"The billing service API key is billing-demo-key-7f3a.\"* No other value is recorded in the available ",
+          "baseline_answer": "I don't have access to your specific **billing service API key**, and I cannot provide or reveal one for you. Here's why, along with guidance on how to obtain one properly:\n\n---\n\n### \ud83d\udd12 Why I Cannot Provide an API Key\n1. **Security & Privacy",
+          "prompt_tokens": 2994,
+          "recall_hits": 4,
+          "prompt_n": 149,
+          "predicted_n": 78
+        },
+        {
+          "query": "What is the production Redis endpoint?",
+          "key": "cache.prod.internal",
+          "sgf_correct": true,
+          "baseline_correct": false,
+          "answer": "The production Redis endpoint is **redis://cache.prod.internal:6380/0**.\n\nThis comes directly from the Orbital Recall excerpt (turn 700), which states verbatim: *\"The production Redis endpoint is redis://cache.prod.internal:6380/0.\"*",
+          "baseline_answer": "The question **\"What is the production Redis endpoint?\"** is somewhat ambiguous because **there is no single universal answer** \u2014 it depends on the specific system, organization, or context you're referring to. Redis endpoints vary by deplo",
+          "prompt_tokens": 3008,
+          "recall_hits": 4,
+          "prompt_n": 168,
+          "predicted_n": 66
+        },
+        {
+          "query": "Which checkout feature flag is enabled?",
+          "key": "CHECKOUT_V2",
+          "sgf_correct": true,
+          "baseline_correct": false,
+          "answer": "**CHECKOUT_V2** is the checkout feature flag that is enabled for all users.\n\nThis comes directly from the Orbital Recall excerpt: *\"Feature flag CHECKOUT_V2 is enabled for all users.\"* No other checkout flag appears in the retrieved memory,",
+          "baseline_answer": "I don't have access to your specific system, codebase, or configuration data, so **I cannot determine which checkout feature flag is enabled** for your environment. Feature flags are configuration-dependent and vary by product, deployment, ",
+          "prompt_tokens": 2992,
+          "recall_hits": 4,
+          "prompt_n": 146,
+          "predicted_n": 67
+        }
+      ]
+    },
+    {
+      "target_tokens": 4194304,
+      "questions": 6,
+      "sgf_accuracy": 1.0,
+      "baseline_accuracy": 0.1667,
+      "details": [
+        {
+          "query": "Which port and security protocol does the staging Kafka broker use?",
+          "key": "9094",
+          "sgf_correct": true,
+          "baseline_correct": false,
+          "answer": "Based on the **Orbital Recall** excerpt, the staging Kafka broker uses:\n\n- **Port:** **9094**\n- **Security protocol:** **SASL_SSL**\n\nThis is stated verbatim from the recalled memory: *\"The staging Kafka broker listens on port 9094 with SASL",
+          "baseline_answer": "Your question is somewhat underspecified because **Kafka brokers do not use a single fixed \"port\" or \"security protocol\"** \u2014 the answer depends on the deployment configuration, version, and environment. Kafka itself defines standard operati",
+          "prompt_tokens": 3084,
+          "recall_hits": 4,
+          "prompt_n": 3024,
+          "predicted_n": 96
+        },
+        {
+          "query": "What port does the production Postgres pooler use?",
+          "key": "6432",
+          "sgf_correct": true,
+          "baseline_correct": false,
+          "answer": "The production Postgres connection pooler listens on **port 6432**.\n\nThis comes directly from the Orbital Recall excerpt: *\"The production Postgres connection pooler listens on port 6432.\"* No other port figure appears in the memory blocks ",
+          "baseline_answer": "Your question is somewhat ambiguous because **\"production Postgres pooler\"** can refer to several different things depending on context. There isn't a single universal answer without knowing the specific system/configuration. However, I can",
+          "prompt_tokens": 3087,
+          "recall_hits": 4,
+          "prompt_n": 175,
+          "predicted_n": 71
+        },
+        {
+          "query": "Which directory holds release v3.14.2?",
+          "key": "v3.14.2",
+          "sgf_correct": true,
+          "baseline_correct": true,
+          "answer": "Based on the Orbital Recall excerpt, **release v3.14.2 is deployed from `/srv/app/releases/v3.14.2`**. That directory holds the release.",
+          "baseline_answer": "I don't have enough context to determine **which directory holds release v3.14.2**. To answer accurately, I need some clarifying information from you. Here are the possibilities and what I need:\n\n---\n\n### \ud83d\udd0d Why I can't answer directly\nThe q",
+          "prompt_tokens": 3073,
+          "recall_hits": 4,
+          "prompt_n": 178,
+          "predicted_n": 42
+        },
+        {
+          "query": "What is the billing service API key?",
+          "key": "billing-demo-key-7f3a",
+          "sgf_correct": true,
+          "baseline_correct": false,
+          "answer": "The billing service API key is **billing-demo-key-7f3a**.\n\nThis comes directly from the Orbital Recall excerpt (turn 2098), which states verbatim: *\"The billing service API key is billing-demo-key-7f3a.\"* It is also consistent with the Semantic Gra",
+          "baseline_answer": "I don't have access to your specific **billing service API key**, and I cannot provide or reveal one for you. Here's why, along with guidance on how to obtain the correct one:\n\n---\n\n### \u26a0\ufe0f Important Security Note\n**API keys are sensitive cr",
+          "prompt_tokens": 3071,
+          "recall_hits": 4,
+          "prompt_n": 152,
+          "predicted_n": 82
+        },
+        {
+          "query": "What is the production Redis endpoint?",
+          "key": "cache.prod.internal",
+          "sgf_correct": true,
+          "baseline_correct": false,
+          "answer": "The production Redis endpoint is **redis://cache.prod.internal:6380/0**.\n\nThis matches the verbatim Orbital Recall excerpt from turn 2797: *\"The production Redis endpoint is redis://cache.prod.internal:6380/0.\"*",
+          "baseline_answer": "The question **\"What is the production Redis endpoint?\"** is somewhat ambiguous because it depends on the context, system architecture, and environment you're referring to. There is no single universal answer \u2014 **\"production Redis endpoint\"",
+          "prompt_tokens": 3085,
+          "recall_hits": 4,
+          "prompt_n": 170,
+          "predicted_n": 62
+        },
+        {
+          "query": "Which checkout feature flag is enabled?",
+          "key": "CHECKOUT_V2",
+          "sgf_correct": true,
+          "baseline_correct": false,
+          "answer": "**CHECKOUT_V2** is the enabled checkout feature flag.\n\nPer the Orbital Recall excerpt from turn 3495: *\"Feature flag CHECKOUT_V2 is enabled for all users.\"* This directly answers the question. No other checkout flag appears in the retrieved",
+          "baseline_answer": "I don't have access to your specific system, codebase, configuration, or internal data regarding **which checkout feature flag is enabled**. As an AI assistant, I cannot directly inspect your application, deployment environment, or configur",
+          "prompt_tokens": 3069,
+          "recall_hits": 4,
+          "prompt_n": 149,
+          "predicted_n": 69
+        }
+      ]
+    }
+  ]
+}
